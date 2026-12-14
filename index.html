@@ -1,0 +1,77 @@
+<!-- ARCHIVO: index.html -->
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clínica Veterinaria Huellitas & Amor | Con Sasha</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Enlace a tu hoja de estilos separada -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Contenido completo de la clínica y widget SVG de Sasha -->
+    <header class="sticky top-0 z-40 bg-cream/90 backdrop-blur-md border-b border-sage-light transition-all">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <a href="#inicio" class="flex items-center gap-3 group">
+                    <div class="w-11 h-11 rounded-2xl bg-sage flex items-center justify-center text-white shadow-md group-hover:bg-coral transition-colors duration-300">
+                        <i class="fa-solid fa-paw text-xl"></i>
+                    </div>
+                    <div>
+                        <span class="font-display font-bold text-xl sm:text-2xl text-charcoal tracking-tight block leading-none">
+                            Huellitas <span class="text-coral">&amp;</span> Amor
+                        </span>
+                        <span class="text-xs font-bold text-sage-dark tracking-wider uppercase">Clínica Veterinaria</span>
+                    </div>
+                </a>
+
+                <!-- Navegación Desktop -->
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="#inicio" class="font-bold text-charcoal hover:text-coral transition-colors">Inicio</a>
+                    <a href="#servicios" class="font-bold text-charcoal hover:text-coral transition-colors">Servicios</a>
+                    <a href="#equipo" class="font-bold text-charcoal hover:text-coral transition-colors">Nuestro Equipo</a>
+                    <a href="#tips" class="font-bold text-charcoal hover:text-coral transition-colors">Tips de Sasha</a>
+                    <a href="#preguntale-sasha" class="font-bold text-charcoal hover:text-coral transition-colors">Pregúntale a Sasha</a>
+                    <a href="#agendar" class="font-bold text-charcoal hover:text-coral transition-colors">Agendar Cita</a>
+                </nav>
+
+                <!-- Botones de Acción -->
+                <div class="flex items-center gap-3">
+                    <button onclick="triggerEmergencyModal()" class="bg-coral/15 hover:bg-coral text-coral-dark hover:text-white font-bold px-4 py-2.5 rounded-full text-sm transition-all flex items-center gap-2 border border-coral/30">
+                        <span class="relative flex h-2.5 w-2.5">
+                          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-coral opacity-75"></span>
+                          <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-coral-dark"></span>
+                        </span>
+                        <span class="hidden sm:inline">Urgencias</span> 24/7
+                    </button>
+
+                    <!-- Botón Menú Móvil -->
+                    <button id="mobile-menu-btn" class="md:hidden p-2.5 rounded-xl bg-sage-light text-sage-dark hover:bg-sage hover:text-white transition">
+                        <i class="fa-solid fa-bars text-lg"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menú Móvil Desplegable -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-sage-light px-4 pt-2 pb-6 space-y-2 shadow-lg">
+            <a href="#inicio" class="block px-4 py-2.5 rounded-xl font-bold text-charcoal hover:bg-sage-light">Inicio</a>
+            <a href="#servicios" class="block px-4 py-2.5 rounded-xl font-bold text-charcoal hover:bg-sage-light">Servicios</a>
+            <a href="#equipo" class="block px-4 py-2.5 rounded-xl font-bold text-charcoal hover:bg-sage-light">Nuestro Equipo</a>
+            <a href="#tips" class="block px-4 py-2.5 rounded-xl font-bold text-charcoal hover:bg-sage-light">Tips de Sasha</a>
+            <a href="#preguntale-sasha" class="block px-4 py-2.5 rounded-xl font-bold text-charcoal hover:bg-sage-light">Pregúntale a Sasha</a>
+            <a href="#agendar" class="block px-4 py-2.5 rounded-xl font-bold bg-coral text-white text-center mt-2">Agendar Cita</a>
+        </div>
+    </header>
+    
+    <!-- Secciones: #inicio, #servicios, #equipo, #tips, #agendar y Footer -->
+    <!-- (Usa el código completo de esta página enlazando styles.css y script.js) -->
+
+    <!-- Enlace a tu archivo JavaScript separado -->
+    <script src="script.js"></script>
+</body>
+</html>
